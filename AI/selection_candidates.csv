@@ -1,0 +1,6 @@
+model,pr_auc_all,std_all,worst_all,worst_subject_all,pr_auc_no_acc,std_no_acc,worst_no_acc,worst_subject_no_acc,drop
+catboost,0.972,0.0403,0.854,S15,0.956,0.0642,0.794,S11,0.016
+extra_trees,0.9705,0.0362,0.867,S15,0.9547,0.0727,0.782,S11,0.0158
+adaboost,0.969,0.0428,0.875,S15,0.9579,0.0552,0.805,S15,0.0111
+voting_soft,0.9705,0.0411,0.844,S15,0.9621,0.0685,0.782,S11,0.0085
+stacking_lr,0.9721,0.0334,0.875,S15,0.9575,0.0702,0.784,S11,0.0146

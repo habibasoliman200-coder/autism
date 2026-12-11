@@ -1,0 +1,33 @@
+{
+  "model_version": "adaboost_w60_v1",
+  "model_file": "adaboost_w60_v1.joblib",
+  "features": [
+    "hr_mean",
+    "hr_std",
+    "hr_min",
+    "hr_max",
+    "hr_slope",
+    "eda_mean",
+    "eda_std",
+    "eda_min",
+    "eda_max",
+    "eda_slope",
+    "temp_mean",
+    "temp_std",
+    "temp_min",
+    "temp_max",
+    "temp_slope",
+    "acc_std_mean",
+    "acc_std_max",
+    "acc_peak"
+  ],
+  "window_s": 60,
+  "step_s": 10,
+  "stress_threshold": 0.5,
+  "min_episode_s": 60,
+  "full_alert_s": 120,
+  "merge_gap_s": 60,
+  "trained_on": "WESAD, 15 subjects, 4074 windows (912 stress)",
+  "scikit_learn": "1.9.1",
+  "created_utc": "2026-12-01 11:22:51"
+}
